@@ -23,7 +23,7 @@ static constexpr uint8_t APDS9930_STATUS = 0x13;
 static constexpr uint8_t APDS9930_CMD = 0x80;
 static constexpr uint8_t APDS9930_CMD_AUTO_INCREMENT = 0xA0;
 
-static constexpr uint8_t APDS9930_CHIP_ID = 0x39;
+static constexpr uint8_t APDS9930_CHIP_ID = 0x30;
 
 // ENABLE register bits
 static constexpr uint8_t APDS9930_PON = 0x01;
